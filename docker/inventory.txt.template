@@ -1,0 +1,11 @@
+Fathomline Shipping -- Switchyard Inventory (via NET-SNMP-EXTEND-MIB)
+======================================================================
+Reachable switches on this agent's management segment:
+  core-sw-01 (this agent)
+  core-sw-02
+  shore-rack-04-sw
+
+Inventory flag: FLAG4_PLACEHOLDER
+
+Note to self: config backups for this stack are exposed through the
+same extend mechanism -- see the "backup" extend name.

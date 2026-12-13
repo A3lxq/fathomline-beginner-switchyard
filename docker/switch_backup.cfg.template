@@ -1,0 +1,8 @@
+# core-sw-01-backup.cfg -- last known-good config backup
+# Backup flag: FLAG5_PLACEHOLDER
+[management]
+account = svc_netops
+# TODO: rotate before go-live. Nobody ever did.
+password = FATHOM_NETOPS_PASSWORD_PLACEHOLDER
+notes = Same account, same password, used for interactive SSH login
+        on the switchyard management host itself -- against policy.
